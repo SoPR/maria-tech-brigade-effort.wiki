@@ -49,9 +49,9 @@ Vaya al folder "PARA VOLUNTARIOS": http://bit.ly/2fpm4pD
 - Si tiene foto de una lista escrita de personas, guarde las fotos en el folder llamado LISTAS
 	- Identifique las fotos con un nombre descriptivo:
 	
-		- fecha\_pueblo.jpg
+		- fecha\_pueblo\_numero.jpg
 		
-			- por ejemplo: 092317_AguasBuenas.jpg
+			- por ejemplo: 092317_AguasBuenas\_1.jpg
 		
 		
 **Segunda etapa:**
@@ -61,9 +61,9 @@ Tome la lista de nombres (sea escrita o en una foto) con información de nombre,
 
 - Si procesaste fotos, cámbiale el nombre a:
 
-	- PROCESSED\_fecha\_pueblo.jpg
+	- PROCESSED\_fecha\_pueblo\_numero.jpg
 	
-		- por ejemplo: PROCESSED\_092317\_AguasBuenas.jpg
+		- por ejemplo: PROCESSED\_092317\_AguasBuenas\_1.jpg
 
 
 ### Añade personas que se hayan marcado "safe" en Facebook
