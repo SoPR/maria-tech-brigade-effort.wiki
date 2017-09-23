@@ -26,16 +26,15 @@ TODO: add details on who/how to reach out.
 
 En distintos pages de Facebook, TV, radio, etc. riega todo este este mensaje:
 
-_María Tech Brigade está buscando listas de personas que estén confirmadas como "encontradas" o "seguras" para añadirlos al Google People Finder. Si ya tienes una lista de refugio o de un vecindario, por favor envíala a mariatechbrigade@gmail.com._
+_**María Tech Brigade está buscando listas de personas que estén confirmadas como "encontradas" o "seguras" para añadirlos al Google People Finder. Si ya tienes una lista de refugio o de un vecindario, por favor envíala a mariatechbrigade@gmail.com.**_
 
-_Si estás en la calle como rescatista o en otro carácter, por favor, lleva lápiz y papel y recopila nombres (si es posible con dos apellidos), barrio y pueblo. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros nos encargaremos de añadir los nombres a la base de datos de Google._
+_**Si estás en la calle como rescatista o en otro carácter, por favor, lleva lápiz y papel y recopila nombres (si es posible con dos apellidos), barrio y pueblo. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros nos encargaremos de añadir los nombres a la base de datos de Google.**_
 
-_Compartiremos la información coleccionada con PRFAA y otras entidades que ya están tratando de conectar a personas incomunicadas con sus seres queridos. Su ayuda será esencial para la calma de miles de familiares y amigos que no han podido encontrar a sus seres queridos._
+_**Compartiremos la información coleccionada con PRFAA y otras entidades que ya están tratando de conectar a personas incomunicadas con sus seres queridos. Su ayuda será esencial para la calma de miles de familiares y amigos que no han podido encontrar a sus seres queridos.**_
 
 ### Busca listas de personas que ya están siendo posteadas en Facebook o Twitter
 
-TODO: add instructions and tips on how to search for these pics and add them to our google drive.
-
+Busca información en grupos como [Puerto Rico Maria Updates](https://www.facebook.com/Puerto-Rico-Maria-Updates-1460997273969491/?fref=mentions&pnref=story), tus amigos que se han reportado bien, etc. 
 
 
 ### **IMPORTANTE**: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
@@ -44,28 +43,27 @@ Los esfuerzos de data entry son múltiples.
 
 **Primera etapa:**
 
-Vaya al folder "PARA VOLUNTARIOS": 
+Vaya al folder "PARA VOLUNTARIOS": http://bit.ly/2fpm4pD
 - Si tiene lista escrita de nombres, puede pasar a la próxima etapa.
 	- Si necesita ayuda transcribiendo nombres escritos, tómele una foto a la lista y siga leyendo. 	
-- Si tiene foto de una lista escrita de personas, guarde las fotos en un folder
-	- Identifique el folder con un nombre descriptivo:
+- Si tiene foto de una lista escrita de personas, guarde las fotos en el folder llamado LISTAS
+	- Identifique las fotos con un nombre descriptivo:
 	
-		- fotos\_susiniciales\_fecha\_pueblo
+		- fecha\_pueblo.jpg
 		
-			- por ejemplo: fotos\_lcm\_092317_AguasBuenas
-			
-		- Dentro del folder ponga un Google Doc o README.txt file describiendo la localización de estas personas y otros comentarios que considere pertinente.
+			- por ejemplo: 092317_AguasBuenas.jpg
+		
 		
 **Segunda etapa:**
 
-Tome la lista de nombres (sea escrita o en foto) con información de nombre, apellido, pueblo, barrio, y fecha, y llene la información PARA CADA PERSONA en el siguiente formulario: 
+Tome la lista de nombres (sea escrita o en una foto) con información de nombre, apellido, pueblo, barrio, y fecha, y llene la información PARA CADA PERSONA en el siguiente formulario: 
 - https://goo.gl/forms/mDMA61NoQah7v3T92
 
-- Si procesaste un folder de fotos, cámbiale el nombre a:
+- Si procesaste fotos, cámbiale el nombre a:
 
-	- PROCESSED\_fotos\_susiniciales\_fecha\_pueblo
+	- PROCESSED\_fecha\_pueblo.jpg
 	
-		- por ejemplo: PROCESSED\_fotos\_lcm\_092317\_AguasBuenas
+		- por ejemplo: PROCESSED\_092317\_AguasBuenas
 
 
 ### Añade personas que se hayan marcado "safe" en Facebook
