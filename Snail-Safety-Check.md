@@ -7,8 +7,8 @@ IMPORTANTE: EL GOBIERNO HA DEJADO CLARO QUE NADIE DEBE ESTAR EN LA CALLE. NO SAL
 
 ### Recopila lista de nombres en papel y lápiz o bolígrafo
 
-a. Recopila lista con nombres,dos apellidos si es posible, pueblo y barrio.  
-b. Tómale una foto a la lista y envíala a mariatechbrigade@gmail.com, por mensaje de texto al 786-789-3099 o Twitter a @matechbrigade.
+- Recopila lista con nombres,dos apellidos si es posible, pueblo y barrio.  
+- Tómale una foto a la lista y envíala a mariatechbrigade@gmail.com, por mensaje de texto al 786-789-3099 o Twitter a @matechbrigade.
 TODO: añadir algún contacto de FB y maybe Whatsapp?
 
 ## Desde tu casa
@@ -26,9 +26,9 @@ TODO: add instructions and tips on how to search for these pics and add them to 
 
 ### Añade personas que se hayan marcado "safe" en Facebook
 
-a. Ve a https://www.facebook.com/safetycheck/hurricane-maria-sep17-2017/friends/
-b. Click en "safe"
-c. Entra la información de tus amigos/as marcadas "safe" en https://docs.google.com/forms/d/1quPNi-_YJEolYSd2aNGp1hgs8OgWqpUdhfU0SdggFDU/viewform.
+- Ve a https://www.facebook.com/safetycheck/hurricane-maria-sep17-2017/friends/
+- Click en "safe"
+- Entra la información de tus amigos/as marcadas "safe" en https://docs.google.com/forms/d/1quPNi-_YJEolYSd2aNGp1hgs8OgWqpUdhfU0SdggFDU/viewform.
 
 ### Provee soporte técnico a personas que estén transcribiendo o subiendo listas 
 
