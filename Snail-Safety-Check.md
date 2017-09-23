@@ -29,7 +29,7 @@ _**María Tech Brigade está buscando listas de personas que estén confirmadas 
 
 _**Si estás en la calle como rescatista o en otro carácter, por favor, lleva lápiz y papel y recopila nombres (si es posible con dos apellidos), barrio y pueblo. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros nos encargaremos de añadir los nombres a la base de datos de Google.**_
 
-_**Si no estás en Puerto Rico, pero has contactado a alguien en la isla que puede recopilar esta información y pasártela, escribe los nombres en lápiz y papel y recopila la misma información mencionada. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros añadimos los nombres a la base de dato de Google.**_
+_**Si no estás en Puerto Rico, pero has contactado a alguien en la isla que puede recopilar esta información y pasártela, escribe los nombres en lápiz y papel y recopila la misma información mencionada. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros añadimos los nombres a la base de datos de Google.**_
 
 _**Compartiremos la información coleccionada con PRFAA y otras entidades que ya están tratando de conectar a personas incomunicadas con sus seres queridos. Su ayuda será esencial para la calma de miles de familiares y amigos que no han podido encontrar a sus seres queridos.**_
 
