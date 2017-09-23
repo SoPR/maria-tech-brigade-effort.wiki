@@ -1,8 +1,11 @@
 Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfuerzo de recopilación de datos de personas que estén sanas y salvas en un refugio o lugar incomunicado. Para lograr esto estamos pidiendo a organizaciones y personas que ya están "on the ground" que nos ayuden a recopilar listas de personas para nosotros añadirlas al Google Person Finder.
 
 # ¿Como puedes ayudar? 
+
 ## Desde tu casa
-### Riega la voz. Pide a personas/prensa/tv/radio/zello/etc. que se unan a este esfuerzo de recopilar nombres. Envíalos a este site. 
+
+### Riega la voz. 
+Pide a personas/prensa/tv/radio/zello/etc. que se unan a este esfuerzo de recopilar nombres. Envíalos a este site. 
 TODO: add details on who/how to reach out. 
 ### Busca listas de personas que ya están siendo posteadas en Facebook o Twitter.
 TODO: add instructions and tips on how to search for these pics and add them to our google drive.
