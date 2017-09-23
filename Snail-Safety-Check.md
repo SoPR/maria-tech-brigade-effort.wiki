@@ -20,7 +20,7 @@ Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfu
 
 ### Riega la voz 
 
-Pide a personas/prensa/tv/radio/zello/etc. que se unan a este esfuerzo de recopilar nombres. Envíalos a este site. 
+Pide a personas/prensa/tv/radio/zello/etc. que se unan a este esfuerzo de recopilar nombres. Envíalos a este link. 
 
 TODO: add details on who/how to reach out. 
 
