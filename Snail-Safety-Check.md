@@ -63,7 +63,7 @@ Tome la lista de nombres (sea escrita o en una foto) con información de nombre,
 
 	- PROCESSED\_fecha\_pueblo.jpg
 	
-		- por ejemplo: PROCESSED\_092317\_AguasBuenas
+		- por ejemplo: PROCESSED\_092317\_AguasBuenas.jpg
 
 
 ### Añade personas que se hayan marcado "safe" en Facebook
