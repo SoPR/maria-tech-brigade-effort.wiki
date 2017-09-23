@@ -1,4 +1,3 @@
-# Snail Safety Check 
 _Favor de verificar este documento para obtener instrucciones_
 
 Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfuerzo de recopilación de datos de personas que estén sanas y salvas en un refugio o lugar incomunicado. Para lograr esto estamos pidiendo a organizaciones y personas que ya están "on the ground" que nos ayuden a recopilar listas de personas para nosotros añadirlas al Google Person Finder.
