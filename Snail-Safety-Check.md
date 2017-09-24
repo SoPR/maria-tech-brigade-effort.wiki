@@ -45,27 +45,42 @@ Los esfuerzos de data entry son múltiples.
 **Primera etapa:**
 
 Vaya al folder "PARA VOLUNTARIOS": http://bit.ly/2fpm4pD
+
 - Si tiene lista escrita de nombres, puede pasar a la próxima etapa.
-	- Si necesita ayuda transcribiendo nombres escritos, tómele una foto a la lista y siga leyendo. 	
+
+    - Si necesita ayuda transcribiendo nombres escritos, tómele una foto a la lista y siga leyendo. 
+    
 - Si tiene foto de una lista escrita de personas, guarde las fotos en el folder llamado LISTAS
-	- Identifique las fotos con un nombre descriptivo:
-	
-		- fecha\_pueblo\_numero.jpg
-		
-			- por ejemplo: 092317_AguasBuenas\_1.jpg
-		
-		
+
+    - Identifique las fotos con un nombre descriptivo:
+    
+        - fechaMMDDYY\_pueblo\_numero.jpg
+        
+            - por ejemplo: 092317_AguasBuenas\_1.jpg   
+ 
 **Segunda etapa:**
 
+Escoje una foto para procesar en el folder LISTAS
+
+- Cámbiale el nombre a la foto siguiendo este protocolo:
+
+    - INPROCESS\_iniciales\_timeHHmmEST\_restodelnombredelafoto
+    
+        - ejemplo: INPROCESS\_LCM\_2054EST\_092317\_AguasBuenas\_1.jpg
+        
+    - **Esto es sumamente importante para no duplicar esfuerzos.** 
+
+- Si notas que una foto tiene INPROCESS time de más de 2 horas (tiempo es EST), TAKE OVER! 
+
 Tome la lista de nombres (sea escrita o en una foto) con información de nombre, apellido, pueblo, barrio, y fecha, y llene la información PARA CADA PERSONA en el siguiente formulario: 
+
 - https://goo.gl/forms/mDMA61NoQah7v3T92
 
-- Si procesaste fotos, cámbiale el nombre a:
+- Al terminar de procesar la foto, cámbiale el nombre a:
 
-	- PROCESSED\_fecha\_pueblo\_numero.jpg
-	
-		- por ejemplo: PROCESSED\_092317\_AguasBuenas\_1.jpg
-
+    - PROCESSED\_fecha\_pueblo\_numero.jpg
+    
+        - por ejemplo: PROCESSED\_092317\_AguasBuenas\_1.jpg
 
 ### Añade personas que se hayan marcado "safe" en Facebook
 
