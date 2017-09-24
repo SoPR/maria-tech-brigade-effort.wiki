@@ -2,6 +2,12 @@ _Favor de verificar este documento para obtener instrucciones_
 
 Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfuerzo de recopilación de datos de personas que estén sanas y salvas en un refugio o lugar incomunicado. Para lograr esto estamos pidiendo a organizaciones y personas que ya están "on the ground" que nos ayuden a recopilar listas de personas para nosotros añadirlas al Google Person Finder.
 
+>**TL;DR**: Si estas en Puerto Rico y ya en la calle, necesitamos tu ayuda recopilando información (nombres, apellidos, barrios y pueblo) de personas que están bien. Si estás fuera de Puerto Rico y tienes contacto con familia/amigos, se un puente y compila la información (nombres, apellidos, barrio, pueblo) de sus amigos, familia, etc. para que sepamos que están bien. 
+
+>>Puedes enviarnos la lista de nombres en cualquier tipo de formato (escrita o foto) a mariatechbrigade@gmail.com. 
+
+> Si quieres ayudar de voluntario, envíanos un email a mariatechbrigade@gmail.com. Continúa leyendo este documento.
+
 # ¿Como puedes ayudar? 
 
 Dos maneras:
@@ -91,6 +97,10 @@ Escoje una foto para procesar en el folder LISTAS
 Tome la lista de nombres (sea escrita o en una foto) con información de nombre, apellido, pueblo, barrio, y fecha, y llene la información PARA CADA PERSONA en el siguiente formulario: 
 
 - https://goo.gl/forms/mDMA61NoQah7v3T92
+	- [PRESIONA AQUI PARA MAS INFORMACION](#Preguntas y Respuestas)
+	
+	- **NO VAMOS, BAJO NINGUNA CIRCUNSTANCIA** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords.
+	
 
 - Al terminar de procesar la foto, cámbiale el nombre a:
 
@@ -110,5 +120,20 @@ https://goo.gl/forms/mDMA61NoQah7v3T92
 Ve a sopr-slack.herokuapp.com y entra al canal de #maria-snail-support.
 TODO: add instructions and pointers on how to grab a list from our google drive, process it and move it to the processed folder.
 
+## Preguntas y Respuestas
 
+### ¿Y si no puedo leer bien el nombre? 
 
+Si la escritura en la foto no es legible, **captura toda la información posible**. Por ejemplo, si la lista es de Barceloneta, el apellido es Colón, pero del nombre sólo entiendes que empieza con R, escríbelo así 
+
+|Nombre| Apellido | Pueblo | Barrio|
+|---| ---| ---| ---|
+|R| Colón| Barceloneta| |
+	
+Si no entiendes un nombre por completo, pásalo. 
+
+### ¿Realmente tengo que escribir mi nombre? 
+Si -- esto nos permite entender mejor quién nos pasó la información. 
+
+### Me preocupa dar información personal.
+Maria Tech Brigade se compromete a no divulgar información personal. Es por esto que estamos pidiendo nombres y apellidos e información general de localización. **NO VAMOS bajo ninguna circunstancia** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords.
