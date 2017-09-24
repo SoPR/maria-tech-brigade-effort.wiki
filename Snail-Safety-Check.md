@@ -1,5 +1,9 @@
 _Favor de verificar este documento para obtener instrucciones_
 
+[PRESS HERE FOR ENGLISH] (# English)
+
+_Favor de verificar este documento para obtener instrucciones_
+
 Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfuerzo de recopilación de datos de personas que estén sanas y salvas en un refugio o lugar incomunicado. Para lograr esto estamos pidiendo a organizaciones y personas que ya están "on the ground" que nos ayuden a recopilar listas de personas para nosotros añadirlas al Google Person Finder.
 
 >**TL;DR**: Si estas en Puerto Rico y ya en la calle, necesitamos tu ayuda recopilando información (nombres, apellidos, barrios y pueblo) de personas que están bien. Si estás fuera de Puerto Rico y tienes contacto con familia/amigos, se un puente y compila la información (nombres, apellidos, barrio, pueblo) de sus amigos, familia, etc. para que sepamos que están bien. 
@@ -133,7 +137,137 @@ Si la escritura en la foto no es legible, **captura toda la información posible
 Si no entiendes un nombre por completo, pásalo. 
 
 ### ¿Realmente tengo que escribir mi nombre? 
-Si -- esto nos permite entender mejor quién nos pasó la información. 
+Si -- esto nos permite saber quién transcribió la información. 
 
 ### Me preocupa dar información personal.
-Maria Tech Brigade se compromete a no divulgar información personal. Es por esto que estamos pidiendo nombres y apellidos e información general de localización. **NO VAMOS BAJO NINGUNA CIRCUNSTANCIA** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords.
+Maria Tech Brigade se compromete a no divulgar información personal. Es por esto que estamos pidiendo nombres y apellidos e información general de localización. **NO VAMOS BAJO NINGUNA CIRCUNSTANCIA** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords. En el renglón de comentarios sí escribe comentarios como "y familia", "estamos bien", "e hijos", etc. 
+
+- - -
+# English
+
+_Please verify this document for instructions_
+
+To help people who are looking for family members, we will help in the data collection effort of people who are safe and sound in a shelter or in solitary confinement. To achieve this we are asking organizations and individuals who are already "on the ground" to help us compile lists of people for us to add to Google Person Finder.
+
+# How can you help? 
+[From the street](# From the street)
+[From your house](# From your house)
+
+## From the street
+
+**IMPORTANT: THE GOVERNMENT HAS MADE IT CLEAR THAT NOBODY SHOULD BE ON THE STREET. DO NOT COME OUT OF YOUR HOUSE JUST TO COLLECT THIS INFORMATION, ONLY DO THIS IF YOU HAVE A REASON TO BE ON THE STREET**
+
+### Copy the list of names on paper and pencil or pen
+- Compile the list with names, two surnames if possible, town and neighborhood (barrio). 
+- Take a photo of the list and send it to **mariatechbrigade@gmail.com**, by text message at 786-789-3099 or Twitter at @matechbrigade 
+
+**If you have access to a Notes app on your phone or computer, and you are able, write the list in text. This is not necessary, but it speeds up our work so we can use copy+paste. 
+
+## From your home
+
+In summary:
+
+1. Spread the word! 
+2. Look for lists of people that are being posted in Facebook or Twitter. 
+3. Transcribe handwritten notes and add names to our database. 
+4. Add people and friends who have marked themselves as "safe" in Facebook. 
+5. Provide technical support to people who are transcribing or uploading lists. 
+
+### Spread the word
+- Ask people/press/tv/radio/zello/etc to join this effort to collect names. Send them to this link. 
+
+- In different pages of Facebook, TV, radio, etc. spread this message: 
+
+**Maria Tech Brigade is looking for lists of people who are confirmed as "found" or "safe" to add to Google People Finder. If you already have a shelter or neighborhood list, please send it to mariatechbrigade@gmail.com.**
+
+**If you are on the street as a rescuer or in another capacity, please take a pencil and paper and collect names (if possible with two surnames), neighborhood and town. When you have the list, send it to mariatechbrigade@gmail.com. We will add the names to the Google database.**
+
+**If you are not in Puerto Rico, but you have contacted someone on the island who can collect this information and pass it on, write the names in pencil and paper and collect the same information. If you have access to a Notes app on your phone or a computer, and you are able to, write the list in text. This streamlines our work by allowing us copy + paste but it is not mandatory. When you have the list, send it to mariatechbrigade@gmail.com. We will add the names to the Google database.**
+
+**We will share the information collected with PRFAA and other entities that are already trying to connect people who have no communication with their loved ones. Your help will be essential to help calm thousands of relatives and friends who have not been able to find their loved ones.**
+
+### Search for lists of people already being posted on Facebook, Twitter or Zello channels
+
+Find information in groups like "Puerto Rico Maria Updates", your friends who have reported as safe, etc. 
+
+Look for pictures of lists of people already posted in Zello channels such as "Huracan Mariaa" and send them to us at mariatechbrigade@gmail.com .
+
+## **IMPORTANT**: Transcribe handwritten lists and add names to our database. 
+
+There are multiple ways to support the data entry efforts:
+
+**First step:**
+
+Go to this link: "[FOR VOLUNTEERS](http://bit.ly/2fpm4pD)" http://bit.ly/2fpm4pD
+
+- If you have a list of names, you can move on to the 3rd step.
+	- If you need help transcribing written names, take a picture of the list and read on. 
+	
+- If you have a photo of a written list of people, save the photos in the folder inside "FOR VOLUNTEERS" called "LISTS"
+
+	- Identify photos with a descriptive name:
+	
+		- DateMMDDYYY_Town_numero.jpg
+		
+		- For example: 
+		
+			- 092317_AguasBuenas_1.jpg
+
+**Second step:**
+Choose a photo to process in the LISTS folder
+
+- Change the name to the photo following this protocol: 
+
+    - INPROCESS\_initials\_timeHHmmEST\_restofphotoname
+    
+        - example: INPROCESS\_LCM\_2054EST\_092317\_AguasBuenas\_1.jpg
+        
+    - **This is extremely important in order not to duplicate efforts.** 
+
+- If you notice that a photo has an INPROCESS timestamp of more than 2 hours (time is EST), TAKE OVER! 
+
+**Third step:**
+
+Take the list of names (either written or in a photo) with information of name, surname, town, neighborhood, and date, and fill in the information FOR EACH PERSON in the following form: 
+
+- https://goo.gl/forms/mDMA61NoQah7v3T92
+	- [PRESS HERE FOR MORE INFORMATION](# Questions and Answers )
+	
+	- **WE WILL NOT, UNDER ANY CIRCUMSTANCE** copy phone numbers, emails, social security numbers or other personal information like age to our records.
+	
+
+- When you are done processing the photo, change the name to:
+
+    - PROCESSED\_date\_town\_number.jpg
+    
+        - example: PROCESSED\_092317\_AguasBuenas\_1.jpg
+        
+### Add people marked "safe" on Facebook
+
+- Go to https://www.facebook.com/safetycheck/hurricane-maria-sep17-2017/friends/
+- Click on "safe"
+- Enter the information of your friends marked "safe" at https://goo.gl/forms/mDMA61NoQah7v3T92 
+
+### Provide technical support to people who are transcribing or uploading lists.  
+
+Go to sopr-slack.herokuapp.com y enter the #maria-snail-support channel.
+
+
+## Questions and Answers
+
+### What if I cannot read a name? 
+
+If the handwriting on the photo is not legible, **capture as much information as you can**. For example, if the list is from Barrio Voladoras in Moca, the last name of a person is Ruiz Colón, but you only understand that the first name starts with an R, write it like this: 
+|First Name| Last Names | Town | Barrio|
+|---| ---| ---| ---|
+|R| Colón| Moca| Voladoras|
+	
+If you don't understand anything at all in an entry, pass it. 
+
+### Do I really have to write my name? 
+
+Yes -- this allows us to know who transcribed the information. 
+
+### I am worried about writing personal information.
+Maria Tech Brigade is committed not to divulge personal information. This is why we are asking for first names, surnames and general information about localization. **UNDER NO CIRCUMSTANCES** we will copy phone numbers, emails, social security numbers, or any other personal information, like age, to our records. Do add comments like "y familia", "estamos bien", etc. ("with family", "we are ok", etc.) to that data field. 
+
