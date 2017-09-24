@@ -28,6 +28,8 @@ En resumen:
 1. Riega la voz
 2. Busca listas de personas que ya están siendo posteadas en Facebook o Twitter
 3. Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
+4. Añade personas que se hayan marcado "safe" en Facebook
+5. Provee soporte técnico a personas que estén transcribiendo o subiendo listas
 
 ### Riega la voz 
 
