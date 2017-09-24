@@ -8,12 +8,13 @@ Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfu
 
 **IMPORTANTE: EL GOBIERNO HA DEJADO CLARO QUE NADIE DEBE ESTAR EN LA CALLE. NO SALGAS DE TU CASA SOLO PARA RECOPILAR ESTA INFORMACIÓN. SOLO PROCEDE SI YA TIENES UNA RAZÓN PARA ESTAR EN LA CALLE.** 
 
-### Recopila lista de nombres en papel y lápiz o bolígrafo
+### Recopila lista de nombres en papel y lápiz o bolígrafo.
 
 - Recopila lista con nombres,dos apellidos si es posible, pueblo y barrio. 
  
 - Tómale una foto a la lista y envíala a mariatechbrigade@gmail.com, por mensaje de texto al 786-789-3099 o Twitter a @matechbrigade.
 
+**Si tienes acceso a un app de Notas en tu teléfono o a una computadora, y te es posible, escribe la lista en texto. Esto _no es necesario_ pero agiliza nuestra labor al poder darle copy+paste** 
 
 ## Desde tu casa
 
@@ -29,7 +30,7 @@ _**María Tech Brigade está buscando listas de personas que estén confirmadas 
 
 _**Si estás en la calle como rescatista o en otro carácter, por favor, lleva lápiz y papel y recopila nombres (si es posible con dos apellidos), barrio y pueblo. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros nos encargaremos de añadir los nombres a la base de datos de Google.**_
 
-_**Si no estás en Puerto Rico, pero has contactado a alguien en la isla que puede recopilar esta información y pasártela, escribe los nombres en lápiz y papel y recopila la misma información mencionada. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros añadimos los nombres a la base de datos de Google.**_
+_**Si no estás en Puerto Rico, pero has contactado a alguien en la isla que puede recopilar esta información y pasártela, escribe los nombres en lápiz y papel y recopila la misma información mencionada. Si tienes acceso a un app de Notas en tu teléfono o a una computadora, y te es posible, escribe la lista en texto. Esto agiliza nuestra labor al poder darle copy+paste pero _no es necesario_. Cuando tengas la lista, envíala a mariatechbrigade@gmail.com. Nosotros añadimos los nombres a la base de datos de Google.**_
 
 _**Compartiremos la información coleccionada con PRFAA y otras entidades que ya están tratando de conectar a personas incomunicadas con sus seres queridos. Su ayuda será esencial para la calma de miles de familiares y amigos que no han podido encontrar a sus seres queridos.**_
 
