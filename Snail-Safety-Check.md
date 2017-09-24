@@ -4,6 +4,11 @@ Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfu
 
 # ¿Como puedes ayudar? 
 
+Dos maneras:
+
+* [Desde la calle](#desde-la-calle)
+* [Desde tu casa](#desde-tu-casa)
+
 ## Desde la calle
 
 **IMPORTANTE: EL GOBIERNO HA DEJADO CLARO QUE NADIE DEBE ESTAR EN LA CALLE. NO SALGAS DE TU CASA SOLO PARA RECOPILAR ESTA INFORMACIÓN. SOLO PROCEDE SI YA TIENES UNA RAZÓN PARA ESTAR EN LA CALLE.** 
