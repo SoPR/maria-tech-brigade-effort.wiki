@@ -124,11 +124,11 @@ TODO: add instructions and pointers on how to grab a list from our google drive,
 
 ### ¿Y si no puedo leer bien el nombre? 
 
-Si la escritura en la foto no es legible, **captura toda la información posible**. Por ejemplo, si la lista es de Barceloneta, el apellido es Colón, pero del nombre sólo entiendes que empieza con R, escríbelo así 
+Si la escritura en la foto no es legible, **captura toda la información posible**. Por ejemplo, si la lista es del barrio Voladoras de Moca, y los apellidos son Ruiz Colón, pero del nombre sólo entiendes que empieza con R, escríbelo así 
 
 |Nombre| Apellido | Pueblo | Barrio|
 |---| ---| ---| ---|
-|R| Colón| Barceloneta| |
+|R| Ruiz Colón| Moca| Voladoras|
 	
 Si no entiendes un nombre por completo, pásalo. 
 
