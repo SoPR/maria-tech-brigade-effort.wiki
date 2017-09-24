@@ -1,6 +1,6 @@
 _Favor de verificar este documento para obtener instrucciones_
 
-[PRESS HERE FOR ENGLISH] (#English )
+[PRESS HERE FOR ENGLISH] (#English)
 
 _Favor de verificar este documento para obtener instrucciones_
 
@@ -142,7 +142,8 @@ Si -- esto nos permite saber quién transcribió la información.
 ### Me preocupa dar información personal.
 Maria Tech Brigade se compromete a no divulgar información personal. Es por esto que estamos pidiendo nombres y apellidos e información general de localización. **NO VAMOS BAJO NINGUNA CIRCUNSTANCIA** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords. En el renglón de comentarios sí escribe comentarios como "y familia", "estamos bien", "e hijos", etc. 
 
-- - -
+
+
 # English
 
 _Please verify this document for instructions_
