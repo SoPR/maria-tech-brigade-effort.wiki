@@ -136,4 +136,4 @@ Si no entiendes un nombre por completo, pásalo.
 Si -- esto nos permite entender mejor quién nos pasó la información. 
 
 ### Me preocupa dar información personal.
-Maria Tech Brigade se compromete a no divulgar información personal. Es por esto que estamos pidiendo nombres y apellidos e información general de localización. **NO VAMOS bajo ninguna circunstancia** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords.
+Maria Tech Brigade se compromete a no divulgar información personal. Es por esto que estamos pidiendo nombres y apellidos e información general de localización. **NO VAMOS BAJO NINGUNA CIRCUNSTANCIA** a copiar números de teléfono, correos electrónicos, números de seguro social, u otros datos personales como edad a los récords.
