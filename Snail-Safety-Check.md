@@ -46,7 +46,7 @@ Los esfuerzos de data entry son múltiples.
 
 Vaya al folder "PARA VOLUNTARIOS": http://bit.ly/2fpm4pD
 
-- Si tiene lista escrita de nombres, puede pasar a la próxima etapa.
+- Si tiene lista escrita de nombres, puede pasar a la 3ra etapa.
 
     - Si necesita ayuda transcribiendo nombres escritos, tómele una foto a la lista y siga leyendo. 
     
@@ -71,6 +71,8 @@ Escoje una foto para procesar en el folder LISTAS
     - **Esto es sumamente importante para no duplicar esfuerzos.** 
 
 - Si notas que una foto tiene INPROCESS time de más de 2 horas (tiempo es EST), TAKE OVER! 
+
+** Tercera etapa: **
 
 Tome la lista de nombres (sea escrita o en una foto) con información de nombre, apellido, pueblo, barrio, y fecha, y llene la información PARA CADA PERSONA en el siguiente formulario: 
 
