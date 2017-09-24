@@ -72,7 +72,7 @@ Escoje una foto para procesar en el folder LISTAS
 
 - Si notas que una foto tiene INPROCESS time de más de 2 horas (tiempo es EST), TAKE OVER! 
 
-** Tercera etapa: **
+**Tercera etapa:**
 
 Tome la lista de nombres (sea escrita o en una foto) con información de nombre, apellido, pueblo, barrio, y fecha, y llene la información PARA CADA PERSONA en el siguiente formulario: 
 
