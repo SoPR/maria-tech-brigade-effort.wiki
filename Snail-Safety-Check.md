@@ -23,6 +23,12 @@ Dos maneras:
 
 ## Desde tu casa
 
+En resumen:
+
+1. Riega la voz
+2. Busca listas de personas que ya están siendo posteadas en Facebook o Twitter
+3. Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
+
 ### Riega la voz 
 
 Pide a personas/prensa/tv/radio/zello/etc. que se unan a este esfuerzo de recopilar nombres. Envíalos a este link. 
