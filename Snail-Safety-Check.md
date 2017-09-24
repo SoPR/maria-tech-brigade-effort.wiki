@@ -1,6 +1,6 @@
 _Favor de verificar este documento para obtener instrucciones_
 
-[PRESS HERE FOR ENGLISH] (#English)
+**SCROLL DOWN FOR ENGLISH**
 
 _Favor de verificar este documento para obtener instrucciones_
 
