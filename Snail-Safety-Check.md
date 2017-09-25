@@ -18,7 +18,7 @@ Dos maneras:
 
 * [Desde la calle](#desde-la-calle)
 * [Desde tu casa](#desde-tu-casa)
-* [Voluntarios](#IMPORTANTE: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos)
+* [Voluntarios](#VOLUNTARIOS)
 
 ## Desde la calle
 
