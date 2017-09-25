@@ -1,6 +1,6 @@
 _Favor de verificar este documento para obtener instrucciones_
 
-**SCROLL DOWN FOR ENGLISH**
+[**CLICK HERE FOR ENGLISH**](#english)
 
 _Favor de verificar este documento para obtener instrucciones_
 
@@ -168,6 +168,8 @@ Maria Tech Brigade se compromete a no divulgar información personal. Es por est
 
 
 # English
+
+[**PRESIONE AQUI PARA ESPAÑOL**](#spanish)
 
 _Please verify this document for instructions_
 
