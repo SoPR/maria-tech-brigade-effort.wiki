@@ -174,9 +174,10 @@ _Please verify this document for instructions_
 To help people who are looking for family members, we will help in the data collection effort of people who are safe and sound in a shelter or in solitary confinement. To achieve this we are asking organizations and individuals who are already "on the ground" to help us compile lists of people for us to add to Google Person Finder.
 
 # How can you help? 
-[From the street](# From the street)
-[From your house](# From your house)
-[Volunteers](#VOLUNTEERS)
+
+* [From the street](#From-the-street)
+* [From your house](#From-your-house)
+* [Volunteers](#VOLUNTEERS)
 
 ## From the street
 
