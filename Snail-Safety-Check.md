@@ -14,7 +14,7 @@ Para ayudar a personas que estén buscando familiares, vamos a ayudar en el esfu
 
 # ¿Como puedes ayudar? 
 
-Dos maneras:
+Tres maneras:
 
 * [Desde la calle](#desde-la-calle)
 * [Desde tu casa](#desde-tu-casa)
@@ -176,6 +176,7 @@ To help people who are looking for family members, we will help in the data coll
 # How can you help? 
 [From the street](# From the street)
 [From your house](# From your house)
+[Volunteers](#VOLUNTEERS)
 
 ## From the street
 
