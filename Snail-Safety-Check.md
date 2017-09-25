@@ -63,7 +63,9 @@ _**Compartiremos la información coleccionada con PRFAA y otras entidades que ya
 Busca información en grupos como [Puerto Rico Maria Updates](https://www.facebook.com/Puerto-Rico-Maria-Updates-1460997273969491/?fref=mentions&pnref=story), tus amigos que se han reportado bien, etc. 
 
 
-### IMPORTANTE: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
+## VOLUNTARIOS
+
+**IMPORTANTE**: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
 
 Los esfuerzos de data entry son múltiples. 
 
@@ -214,7 +216,9 @@ Find information in groups like "Puerto Rico Maria Updates", your friends who ha
 
 Look for pictures of lists of people already posted in Zello channels such as "Huracan Mariaa" and send them to us at mariatechbrigade@gmail.com .
 
-## **IMPORTANT**: Transcribe handwritten lists and add names to our database. 
+## VOLUNTEERS
+
+**IMPORTANT**: Transcribe handwritten lists and add names to our database. 
 
 There are multiple ways to support the data entry efforts.
 
