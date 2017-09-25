@@ -1,4 +1,4 @@
-_Favor de verificar este documento para obtener instrucciones_
+# Español
 
 [**CLICK HERE FOR ENGLISH**](#english)
 
