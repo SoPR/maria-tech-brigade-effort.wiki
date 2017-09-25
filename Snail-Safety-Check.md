@@ -169,7 +169,7 @@ Maria Tech Brigade se compromete a no divulgar información personal. Es por est
 
 # English
 
-[**PRESIONE AQUI PARA ESPAÑOL**](#spanish)
+[**PRESIONE AQUI PARA ESPAÑOL**](#espanol)
 
 _Please verify this document for instructions_
 
