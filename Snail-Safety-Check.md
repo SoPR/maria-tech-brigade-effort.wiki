@@ -18,6 +18,7 @@ Dos maneras:
 
 * [Desde la calle](#desde-la-calle)
 * [Desde tu casa](#desde-tu-casa)
+* [Voluntarios](#IMPORTANTE: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos)
 
 ## Desde la calle
 
@@ -62,9 +63,29 @@ _**Compartiremos la información coleccionada con PRFAA y otras entidades que ya
 Busca información en grupos como [Puerto Rico Maria Updates](https://www.facebook.com/Puerto-Rico-Maria-Updates-1460997273969491/?fref=mentions&pnref=story), tus amigos que se han reportado bien, etc. 
 
 
-### **IMPORTANTE**: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
+### IMPORTANTE: Transcribe listas escritas a mano y añade los nombres a nuestra base de datos.
 
 Los esfuerzos de data entry son múltiples. 
+
+**¿Cómo ayudarnos a hacer data entry?**
+
+Sencillo, solicita ser parte de nuestro espacio de trabajo en Slack, visitando el siguiente enlace:
+
+[http://sopr-slack.herokuapp.com/](http://sopr-slack.herokuapp.com/)
+
+Escribe tu email y presiona **[GET MY INVITE]**.
+
+Una invitación será enviada a tu correo electrónico de inmediatio con el siguiente contenido:
+
+>Join SoPR on Slack
+>
+SoPR Inviter (slackin-sopr@jpadilla.com) has invited you to join the Slack workspace SoPR. Join now to start collaborating!
+
+Presiona el botón que dice **[Join Now]** y sigue los pasos indicados para crear tu cuenta de Slack.
+
+Una vez tengas tu usuario de Slack, entra a nuestro espacio de trabajo SoPR y busca el canal #maria-snail-support, preséntate y uno de nuestros miembros se comunicará contigo.
+
+### Data Entry 
 
 **Primera etapa:**
 
@@ -195,7 +216,26 @@ Look for pictures of lists of people already posted in Zello channels such as "H
 
 ## **IMPORTANT**: Transcribe handwritten lists and add names to our database. 
 
-There are multiple ways to support the data entry efforts:
+There are multiple ways to support the data entry efforts.
+
+How can you help us do data-entry?
+
+Simple, send us a request to join our Slack workspace, by following this link:
+
+[http://sopr-slack.herokuapp.com/](http://sopr-slack.herokuapp.com/)
+
+Enter you email and click on **[GET MY INVITE]**.
+
+An invitation will be send to your email shortly with the folling message:
+>Join SoPR on Slack
+
+>SoPR Inviter (slackin-sopr@jpadilla.com) has invited you to join the Slack workspace SoPR. Join now to start collaborating!
+
+Press the button labeled **[Join Now]**, then follow the instructions for creating your Slack account.
+
+Once your Slack account is ready, visit our SoPR workspace and find the #maria-snail-support channel, introduce yourself and one of our members will contact you. 
+
+### Data Entry 
 
 **First step:**
 
