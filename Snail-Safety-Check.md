@@ -18,7 +18,7 @@ Tres maneras:
 
 * [Desde la calle](#desde-la-calle)
 * [Desde tu casa](#desde-tu-casa)
-* [Voluntarios](#VOLUNTARIOS)
+* [Voluntarios](#voluntarios)
 
 ## Desde la calle
 
