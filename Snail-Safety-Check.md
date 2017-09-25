@@ -223,7 +223,7 @@ Look for pictures of lists of people already posted in Zello channels such as "H
 
 There are multiple ways to support the data entry efforts.
 
-How can you help us do data-entry?
+How to help us with data-entry?
 
 Simple, send us a request to join our Slack workspace, by following this link:
 
@@ -236,7 +236,7 @@ An invitation will be send to your email shortly with the folling message:
 
 >SoPR Inviter (slackin-sopr@jpadilla.com) has invited you to join the Slack workspace SoPR. Join now to start collaborating!
 
-Press the button labeled **[Join Now]**, then follow the instructions for creating your Slack account.
+Press the **[Join Now]** button, then follow the instructions for creating your Slack account.
 
 Once your Slack account is ready, visit our SoPR workspace and find the #maria-snail-support channel, introduce yourself and one of our members will contact you. 
 
