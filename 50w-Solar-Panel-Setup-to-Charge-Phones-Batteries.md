@@ -1,12 +1,12 @@
 **IMPORTANT: While this is a simple and easy to implement setup, this is an electric system and you have to be careful. Proper safety measures and caution should be taken to avoid a potential fire. If you connect anything and start to feel any wire get hot or smell burning, disconnect immediately and ask for help. Make sure it is kept away from children as they might get hurt or cause damage to the system that could cause a fire or worse.**
 
-I’ve been trying to get a Solar Setup running in order to help my family be able to charge their devices throughout the crisis after Maria. A solar setup is a lot simpler than I had expected and basically has 4 parts which are all fairly straightforward to work with.
+I’ve been trying to get a Solar Setup running in order to help my family be able to charge their devices throughout the crisis after Maria. The goal here was to be able to build a system that is accessible to people in PR leveraging the resources left available after the hurricane. Because of this I have sourced all parts from Amazon in order to make it simple for anyone trying to do this themselves to receive at their doorstep as USPS starts operating agian. The only parts you will have to source locally are the battery and some tools. Any car battery can be used with the proper precautions being taken.
+
+A solar setup is a lot simpler than I had expected and basically has 4 parts which are all fairly straightforward to work with.
 1. Solar Panel - Converts sunlight into electricity
 2. Charge Controller - Takes the energy from the solar panel and charges the battery with it. Also controls the load being taken from the battery so the battery isn’t overdischarged and damaged.
 3. Battery Bank - This can be a range of things but a single car battery for a basic setup will work.
 4. Power Source (Power Inverter or Car Charger) - This is how we will consume the solar power. The power inverter will allow us to run 110V AC devices (regular things you plug on the wall) but you can also opt for using a cigarette lighter adapter and a car charger.
-
-The goal here to be able to build a system that is accessible to people in PR after Hurricane Maria. Because of this I have sourced all parts from Amazon in order to make it simple for anyone trying to do this themselves. The only part you will have to source locally is the battery and any car battery can be used with the proper precautions. The setup that I used to test is out of stock so I have updated this with a similar and simpler setup.
 
 For the solar panel and charge controller [Renogy has a decently priced bundle for a 50W kit.]( https://smile.amazon.com/gp/product/B00DCDZOI0/ref=as_li_qf_sp_asin_il_tl?ie=UTF8&tag=solartechguid-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=B00DCDZOI0&linkId=7ea3f2493979823f73690c776c0f9cca)
 This kit includes:
