@@ -1,5 +1,3 @@
-> Looking for feedback on this write up for a small solar panel charger for the home that people can use to charge their devices. Thanks!
-
 **IMPORTANT: While this is a simple and easy to implement setup, this is an electric system and you have to be careful. Proper safety measures and caution should be taken to avoid a potential fire. If you connect anything and start to feel any wire get hot or smell burning, disconnect immediately and ask for help. Make sure it is kept away from children as they might get hurt or cause damage to the system that could cause a fire or worse.**
 
 I’ve been trying to get a Solar Setup running in order to help my family be able to charge their devices throughout the crisis after Maria. A solar setup is a lot simpler than I had expected and basically has 4 parts which are all fairly straightforward to work with.
